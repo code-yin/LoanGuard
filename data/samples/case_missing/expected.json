@@ -1,0 +1,6 @@
+{
+  "missing_should_include": ["M03", "M04", "M05"],
+  "high_risk_should_include": [],
+  "needs_human_review": false,
+  "note": "以缺件为主的演示案"
+}

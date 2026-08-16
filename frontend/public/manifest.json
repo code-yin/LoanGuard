@@ -1,0 +1,19 @@
+{
+  "name": "LoanGuard 信贷材料预审",
+  "short_name": "LoanGuard",
+  "description": "贷款申请材料预审助手 · 模拟演示",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1c18",
+  "theme_color": "#0b1c18",
+  "lang": "zh-CN",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
